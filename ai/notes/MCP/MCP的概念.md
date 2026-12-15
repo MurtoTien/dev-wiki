@@ -1,3 +1,5 @@
+[官方网站](https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture)
+
 ## 什么是MCP
 MCP即Model Context Protocol（模型上下文协议）。是AI 应用程连接到外部系统的开放协议。可以通过它去连接数据源（本地文件、数据库等）、工具（搜索引擎、计算器等）。可以将MCP视为人工智能应用的USB-C接口。
 

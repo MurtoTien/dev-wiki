@@ -1,0 +1,5 @@
+# 本地 MCP / Agent 配置文件（包含本机绝对路径或敏感 Token，不提交到仓库）
+**/mcp_config.json
+.agents/plugins/std_local_file/plugin.json
+.mcp.json
+.codex/config.toml

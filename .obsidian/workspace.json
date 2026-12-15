@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ai/notes/MCP/MCP的概念.md",
+                "file": "ai/notes/Skill/dev-note-writer/SKILL.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "MCP的概念"
+              "title": "SKILL"
             }
           }
         ]
@@ -190,17 +190,22 @@
   },
   "active": "546f6b4aca2951c8",
   "lastOpenFiles": [
+    "ai/notes/MCP/MCP的概念.md",
+    "ai/notes/Skill/dev-note-writer/scripts/check_note.py",
+    "ai/notes/Skill/dev-note-writer/assets/note-template.md",
+    "ai/notes/Skill/dev-note-writer/references/style-guide.md",
+    "ai/notes/Skill/dev-note-writer/scripts",
+    "ai/notes/Skill/dev-note-writer/references",
+    "ai/notes/Skill/dev-note-writer/assets",
+    "ai/notes/Skill/dev-note-writer/SKILL.md",
+    "ai/notes/Skill/dev-note-writer",
+    "ai/notes/Skill/skill的概念呢.md",
+    "file:/Users/murto/.codex/skills/ian-xiaohei-illustrations/SKILL.md",
+    "ai/notes/Skill",
+    "ai/notes/未命名文件夹",
     "ai/notes/MCP/objs/std_local_file/README.md",
     "ai/notes/MCP/objs/std_local_file/__pycache__/server.cpython-312.pyc",
     "ai/notes/MCP/objs/std_local_file/__pycache__",
-    "ai/notes/MCP/objs/std_local_file/tests/__pycache__/test_server.cpython-312-pytest-9.2.0.pyc",
-    "ai/notes/MCP/objs/std_local_file/tests/__pycache__",
-    "ai/notes/MCP/objs/std_local_file/uv.lock",
-    "ai/notes/MCP/objs/std_local_file/tests/test_server.py",
-    "ai/notes/MCP/objs/std_local_file/tests",
-    "ai/notes/MCP/objs/std_local_file/server.py",
-    "ai/notes/MCP/objs/std_local_file/pyproject.toml",
-    "ai/notes/MCP/objs/std_local_file",
-    "ai/notes/MCP/MCP的概念.md"
+    "ai/notes/MCP/objs/std_local_file/tests/__pycache__/test_server.cpython-312-pytest-9.2.0.pyc"
   ]
 }
