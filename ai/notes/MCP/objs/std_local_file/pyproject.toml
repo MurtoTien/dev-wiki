@@ -1,0 +1,9 @@
+[project]
+name = "std-local-file"
+version = "0.1.0"
+description = "Standard Python MCP Server for inspecting local Desktop files over stdio."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=2.0.0",
+]
