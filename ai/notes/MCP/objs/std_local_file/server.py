@@ -95,8 +95,40 @@ def list_desktop_files(
     )
 
 
+# 3. 定义并注册 Resource（处理 resources/list 与 resources/read）
+@mcp.resource(
+    "desktop://files",
+    name="desktop_files",
+    title="桌面文件清单",
+    description="以只读 JSON 形式提供本地桌面根目录的文件与文件夹列表。",
+    mime_type="application/json",
+)
+def desktop_files_resource() -> str:
+    """将桌面根目录文件列表作为只读资源暴露给上下文。"""
+    return list_desktop_files()
+
+
+# 4. 定义并注册 Prompt（处理 prompts/list 与 prompts/get）
+@mcp.prompt(
+    title="整理桌面建议",
+    description="生成一段让 AI 分析并给出桌面文件分类与清理建议的提示词模板。",
+)
+def clean_desktop(days: int = 30) -> str:
+    """生成桌面文件整理与清理建议的提示词。
+
+    Args:
+        days: 超过多少天未修改的文件需要重点标注，默认 30 天。
+    """
+    return (
+        f"请先调用 list_desktop_files 查看我本地桌面（~/Desktop）的文件列表，"
+        f"然后按【文档 / 图片 / 安装包 / 其他】分类整理成 Markdown 表格，"
+        f"重点标出超过 {days} 天未修改或占用空间较大的文件，"
+        f"最后给出一份归档与清理建议清单（仅给建议，不要执行任何删除操作）。"
+    )
+
+
 def main() -> None:
-    """3. 以标准 Stdio 传输模式启动 MCP Server。"""
+    """5. 以标准 Stdio 传输模式启动 MCP Server。"""
     logger.info("Starting std_local_file MCP server (stdio)...")
     mcp.run(transport="stdio")
 

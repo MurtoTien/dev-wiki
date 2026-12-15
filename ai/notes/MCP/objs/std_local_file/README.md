@@ -8,11 +8,11 @@
 - `desktop_tools.py`：桌面文件列表查询与路径安全校验实现
 - `pyproject.toml`：基于 `uv` 的依赖配置
 
-## 提供的工具
+## 提供的能力（MCP 三大原语）
 
-| 工具名 | 说明 | 参数 |
-| --- | --- | --- |
-| `list_desktop_files` | 列出本地桌面（`~/Desktop`）的文件和文件夹列表 | `subpath`（可选，相对子目录）、`include_hidden`（可选，是否含隐藏文件，默认 `false`） |
+- **Tool**：`list_desktop_files(subpath="", include_hidden=False)` — 查询桌面文件与文件夹列表
+- **Resource**：`desktop://files` — 以只读 JSON 资源提供桌面根目录文件清单
+- **Prompt**：`clean_desktop(days=30)` — 生成「桌面分类与清理建议」提示词模板
 
 ## 本地运行
 
