@@ -274,3 +274,17 @@ MCP支持两种数据传输方式：
 - **Streamable HTTP（流式 HTTP 传输）**
 	使用 HTTP POST 请求进行客户端到服务器的消息通信，服务端暴露一个统一 HTTP 入口（如 `https://example.com/mcp`）
 	
+
+## MCP Server调试
+官方提供了MCP可视化网页调试台.
+
+步骤如下：：
+- 先cd到你的MCP目录
+- 再执行如下命令，启动web调试网页
+`npx @modelcontextprotocol/inspector .venv/bin/python server.py`
+
+启动后浏览器会打开本地调试页面，操作步骤：
+1. 点击左侧 Connect 建立 Stdio 连接（会触发 initialize 握手）。
+2. 切到 Tools 标签页，点 List Tools（触发 tools/list），就能看到 list_desktop_files 及其参数 Schema。
+3. 选中 list_desktop_files，参数留空直接点 Run Tool（触发 tools/call），就能看到桌面文件列表。
+4. 页面底部的 History 面板会实时展示每一条原始 JSON-RPC 请求与响应报文，正好可以对照你的 MCP的概念.md 一起看。
